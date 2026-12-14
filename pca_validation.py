@@ -26,7 +26,7 @@ except FileNotFoundError:
   if not df.columns.is_unique:
     raise ValueError("Duplicate column names detectd!")
     # Check whether all columns are numerical
-    if not all(pd.api.tupes.is_numeric_dtype(dtype)
+    if not all(pd.api.types.is_numeric_dtype(dtype)
                for dtype in df.dtypes)
     raise TypeError("All columns must contain numerical data!")
     # Check for missing values
